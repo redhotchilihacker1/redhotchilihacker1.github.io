@@ -52,6 +52,22 @@
   id: GHSA-cr9g-mrqw-xprx
   link: https://github.com/tenox7/wfm/security/advisories/GHSA-cr9g-mrqw-xprx
   cvss: "5.4"
+- date: "2026-10-22"
+  finding: "NexoPOS: missing authorization on MCP tools"
+  id: v6.3.0
+  link: https://github.com/Blair2004/NexoPOS/releases/tag/v6.3.0
+  cvss: "9.9"
+- date: "2026-10-22"
+  finding: "NexoPOS: RCE via module migration path"
+  id: v6.2.5
+  link: https://github.com/Blair2004/NexoPOS/releases/tag/v6.2.5
+  cvss: "9.8"
+  joint: true
+- date: "2026-10-22"
+  finding: "NexoPOS: missing permission check on API token creation"
+  id: v6.3.0
+  link: https://github.com/Blair2004/NexoPOS/releases/tag/v6.3.0
+  cvss: "4.3"
 - date: "2026-10-17"
   finding: "An Otter Wiki: stored XSS via sanitizer bypass"
   id: "1a934ad"
