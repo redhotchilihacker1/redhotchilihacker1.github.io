@@ -1,6 +1,11 @@
 # Yeni bulgu eklemek icin bir blok kopyala, en uste yapistir.
 # link: CVE'nin ya da advisory'nin yayinlandigi sayfa. joint: baska arastirmacilarla ortaksa true.
 - date: "2026-12-27"
+  finding: "Clientst0r: unauthenticated stored XSS via email attachments"
+  id: GHSA-v2wj-rvw3-4r93
+  link: https://github.com/agit8or1/clientst0r/security/advisories/GHSA-v2wj-rvw3-4r93
+  cvss: "8.0"
+- date: "2026-12-27"
   finding: "Magic: auth bypass to RCE via predictable JWT key"
   id: GHSA-7jrv-pf98-w894
   link: https://github.com/polterguy/magic/security/advisories/GHSA-7jrv-pf98-w894
