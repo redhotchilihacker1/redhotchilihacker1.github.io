@@ -23,7 +23,7 @@ main>h1{margin:0 0 20px;font-size:21px;line-height:1.3}
 .findings thead th{color:var(--soft);padding-bottom:10px}
 .findings th:last-child,.findings td:last-child{padding-right:0;text-align:right}
 .date,.note,time{color:var(--soft)}
-.date,.id{white-space:nowrap}
+.date,.severity{white-space:nowrap}
 .note{margin:20px 0 0}
 .entry{display:flex;gap:32px;align-items:flex-start;padding:28px 0;border-top:1px solid var(--line)}
 .cover{flex:0 0 264px;aspect-ratio:16/9;padding:20px;display:flex;flex-direction:column;justify-content:center;background:var(--panel);overflow:hidden;font-size:14px}
@@ -63,10 +63,9 @@ nav a{padding:10px 0}
 .findings td{padding:0;font-size:14px}
 .findings .what{grid-column:1/-1;grid-row:1;font-size:16px}
 
-.findings .id{grid-column:1;grid-row:2}
+.findings .severity{grid-column:1;grid-row:2}
 .findings .date{grid-column:2;grid-row:2;align-self:center}
 .findings .score{grid-column:3;grid-row:2}
-.findings .id a{display:inline-block;padding:6px 0}
 .findings .score{align-self:center}
 .entry{flex-direction:column;gap:18px}
 .cover{flex:none;width:100%;max-width:400px}
