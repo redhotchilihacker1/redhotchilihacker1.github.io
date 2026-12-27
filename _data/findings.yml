@@ -11,6 +11,12 @@
   link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-v7mg-pq5w-4c25
   cvss: "9.6"
 - date: "2026-12-27"
+  finding: "MusicFree Desktop: SSRF via open request forwarder"
+  id: GHSA-hc73-2rr5-9rqp
+  link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-hc73-2rr5-9rqp
+  cvss: "9.3"
+  joint: true
+- date: "2026-12-27"
   finding: "MusicFree Desktop: local file read via theme pack"
   id: GHSA-962g-c82q-r42w
   link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-962g-c82q-r42w
