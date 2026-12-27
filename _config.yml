@@ -1,0 +1,17 @@
+# Bu dosyadaki bes satiri doldurman yeterli. Bos biraktigin satir sitede gorunmez.
+title: redhotchilihacker
+bio: ""                 # Mahlasinin altindaki kisa metin
+photo: ""               # Ornek: /assets/photo.jpg (dosyayi assets klasorune koy)
+email: ""               # Ornek: ad@ornek.com
+linkedin: ""            # Ornek: https://www.linkedin.com/in/kullanici-adin/
+github: redhotchilihacker1
+
+description: Published vulnerabilities and writeups by redhotchilihacker.
+url: https://redhotchilihacker1.github.io
+baseurl: ""
+timezone: Europe/Istanbul
+permalink: /writeups/:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude: [README.md]

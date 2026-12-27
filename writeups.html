@@ -1,0 +1,15 @@
+---
+layout: default
+title: Writeups
+permalink: /writeups/
+---
+<h1>Writeups</h1>
+{% for p in site.posts %}<article class="entry">
+<div class="cover {{ p.cover_color }}" aria-hidden="true"><b>{{ p.cover_big | escape }}</b><span>{{ p.cover_small | escape }}</span></div>
+<div class="text">
+<time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%Y-%m-%d' }}</time>
+<h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2>
+<p>{{ p.summary | escape }}</p>
+</div>
+</article>
+{% endfor %}{% if site.posts.size == 0 %}<p>No writeups yet.</p>{% endif %}

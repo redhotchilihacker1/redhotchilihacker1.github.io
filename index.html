@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<h1>Findings</h1>
+<table class="findings">
+<thead><tr><th scope="col">Published</th><th scope="col">Finding</th><th scope="col">CVE</th><th scope="col">CVSS</th></tr></thead>
+<tbody>
+{% for f in site.data.findings %}<tr>
+<td class="date">{{ f.date }}</td>
+<td class="what">{{ f.finding | escape }}{% if f.joint %} *{% endif %}</td>
+<td class="id"><a href="{{ f.link | escape }}">{{ f.id }}</a></td>
+<td class="score">{{ f.cvss }}</td>
+</tr>
+{% endfor %}</tbody>
+</table>
+<p class="note">* Reported jointly with other researchers.</p>

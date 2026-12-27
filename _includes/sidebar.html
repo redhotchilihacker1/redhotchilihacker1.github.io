@@ -1,0 +1,16 @@
+<header class="side">
+{% if site.photo and site.photo != "" %}<img class="photo" src="{{ site.photo | relative_url }}" alt="{{ site.title | escape }}" width="160" height="160">{% endif %}
+<div class="who">
+<a class="name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+{% if site.bio and site.bio != "" %}<p class="bio">{{ site.bio | escape }}</p>{% endif %}
+</div>
+{% if site.posts.size > 0 %}<nav aria-label="Main">
+<a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+<a href="{{ '/writeups/' | relative_url }}"{% if page.url contains "/writeups/" %} aria-current="page"{% endif %}>Writeups</a>
+</nav>{% endif %}
+<div class="contact">
+{% if site.email and site.email != "" %}<a href="mailto:{{ site.email | escape }}">E-mail</a>{% endif %}
+{% if site.github and site.github != "" %}<a href="https://github.com/{{ site.github | escape }}">GitHub</a>{% endif %}
+{% if site.linkedin and site.linkedin != "" %}<a href="{{ site.linkedin | escape }}">LinkedIn</a>{% endif %}
+</div>
+</header>

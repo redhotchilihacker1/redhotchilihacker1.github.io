@@ -1,0 +1,124 @@
+# Yeni bulgu eklemek icin bir blok kopyala, en uste yapistir.
+# link: CVE'nin ya da advisory'nin yayinlandigi sayfa. joint: baska arastirmacilarla ortaksa true.
+- date: "2026-12-27"
+  finding: "MusicFree Desktop: RCE via deep link plugin install"
+  id: GHSA-53hq-pgf9-rjrj
+  link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-53hq-pgf9-rjrj
+  cvss: "9.6"
+- date: "2026-12-27"
+  finding: "MusicFree Desktop: RCE via malicious theme pack"
+  id: GHSA-v7mg-pq5w-4c25
+  link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-v7mg-pq5w-4c25
+  cvss: "9.6"
+- date: "2026-12-27"
+  finding: "MusicFree Desktop: local file read via theme pack"
+  id: GHSA-962g-c82q-r42w
+  link: https://github.com/maotoumao/MusicFreeDesktop/security/advisories/GHSA-962g-c82q-r42w
+  cvss: "7.4"
+- date: "2026-12-27"
+  finding: "Masuit.MyBlogs: unauthenticated RCE chain"
+  id: GHSA-x6g4-xxvm-8r52
+  link: https://github.com/ldqk/Masuit.MyBlogs/security/advisories/GHSA-x6g4-xxvm-8r52
+  cvss: "9.6"
+- date: "2026-12-10"
+  finding: "MediaCMS: SAML auth bypass via unsigned assertions"
+  id: GHSA-44w9-gm7f-5grr
+  link: https://github.com/mediacms-io/mediacms/security/advisories/GHSA-44w9-gm7f-5grr
+  cvss: "9.1"
+- date: "2026-12-02"
+  finding: "GreptimeDB: SSRF via SQL object storage options"
+  id: GHSA-qrqc-44gj-v7qr
+  link: https://github.com/GreptimeTeam/greptimedb/security/advisories/GHSA-qrqc-44gj-v7qr
+  cvss: "7.7"
+  joint: true
+- date: "2026-11-25"
+  finding: "WPAdverts: stored XSS"
+  id: CVE-2026-129052
+  link: https://patchstack.com/database/wordpress/plugin/wpadverts/vulnerability/wordpress-wpadverts-plugin-2-3-5-cross-site-scripting-xss-vulnerability
+  cvss: "7.1"
+- date: "2026-11-14"
+  finding: "wfm: stored XSS via file upload"
+  id: GHSA-cr9g-mrqw-xprx
+  link: https://github.com/tenox7/wfm/security/advisories/GHSA-cr9g-mrqw-xprx
+  cvss: "5.4"
+- date: "2026-10-17"
+  finding: "An Otter Wiki: stored XSS via sanitizer bypass"
+  id: "1a934ad"
+  link: https://github.com/redimp/otterwiki/commit/1a934ade3f3a8a04bb2c42e68ada6385b74345ce
+  cvss: "8.7"
+- date: "2026-10-17"
+  finding: "An Otter Wiki: stored XSS via attachments"
+  id: "16d5dbf"
+  link: https://github.com/redimp/otterwiki/commit/16d5dbf0f1666aecea7b31f5e69c7367f5288c27
+  cvss: "8.7"
+- date: "2026-10-17"
+  finding: "An Otter Wiki: predictable SECRET_KEY in Docker"
+  id: "7d99d41"
+  link: https://github.com/redimp/otterwiki/commit/7d99d41238b992081bbd36d3efd2689f58796467
+  cvss: "7.4"
+- date: "2026-10-15"
+  finding: "WLED: out-of-bounds read on an empty playlist"
+  id: GHSA-rrjq-j36x-xrpq
+  link: https://github.com/wled/WLED/security/advisories/GHSA-rrjq-j36x-xrpq
+  cvss: "6.5"
+- date: "2026-10-14"
+  finding: "Masuit.MyBlogs: stored XSS via anonymous upload"
+  id: GHSA-8499-j5vw-56fj
+  link: https://github.com/ldqk/Masuit.MyBlogs/security/advisories/GHSA-8499-j5vw-56fj
+  cvss: "6.1"
+- date: "2026-10-13"
+  finding: "Masuit.MyBlogs: admin file write to RCE"
+  id: GHSA-5q8j-3jgm-f7x5
+  link: https://github.com/ldqk/Masuit.MyBlogs/security/advisories/GHSA-5q8j-3jgm-f7x5
+  cvss: "7.2"
+- date: "2026-10-12"
+  finding: "Masuit.MyBlogs: credentials in insecure cookies"
+  id: GHSA-9vcv-wmpq-qxhr
+  link: https://github.com/ldqk/Masuit.MyBlogs/security/advisories/GHSA-9vcv-wmpq-qxhr
+  cvss: "6.1"
+- date: "2026-10-06"
+  finding: "WebErpMesv2: stored XSS via Content-Type"
+  id: GHSA-cqq2-7c22-p2gg
+  link: https://github.com/SMEWebify/WebErpMesv2/security/advisories/GHSA-cqq2-7c22-p2gg
+  cvss: "8.7"
+- date: "2026-10-06"
+  finding: "WebErpMesv2: stored XSS via SVG upload"
+  id: GHSA-cvm4-63hj-966j
+  link: https://github.com/SMEWebify/WebErpMesv2/security/advisories/GHSA-cvm4-63hj-966j
+  cvss: "8.7"
+- date: "2026-10-06"
+  finding: "WebErpMesv2: stored XSS in email templates"
+  id: GHSA-fp5p-mpqh-7fvx
+  link: https://github.com/SMEWebify/WebErpMesv2/security/advisories/GHSA-fp5p-mpqh-7fvx
+  cvss: "8.1"
+- date: "2026-10-06"
+  finding: "WebErpMesv2: broken access control on Products"
+  id: GHSA-rqxq-q992-xj2h
+  link: https://github.com/SMEWebify/WebErpMesv2/security/advisories/GHSA-rqxq-q992-xj2h
+  cvss: "8.1"
+- date: "2026-10-06"
+  finding: "WebErpMesv2: DOM XSS in the nesting view"
+  id: GHSA-8fp9-7236-m69r
+  link: https://github.com/SMEWebify/WebErpMesv2/security/advisories/GHSA-8fp9-7236-m69r
+  cvss: "7.7"
+- date: "2026-10-05"
+  finding: "hr-payroll: stored XSS in announcements"
+  id: GHSA-33gf-c968-284g
+  link: https://github.com/Devnawjesh/hr-payroll/security/advisories/GHSA-33gf-c968-284g
+  cvss: "8.7"
+- date: "2026-10-05"
+  finding: "hr-payroll: stored and DOM XSS in team members"
+  id: GHSA-4q5p-v8p6-vrjj
+  link: https://github.com/Devnawjesh/hr-payroll/security/advisories/GHSA-4q5p-v8p6-vrjj
+  cvss: "8.7"
+- date: "2026-10-05"
+  finding: "FacturaScripts: unauthenticated RCE in the installer"
+  id: GHSA-3cjq-m4qh-3w8p
+  link: https://github.com/NeoRazorX/facturascripts/security/advisories/GHSA-3cjq-m4qh-3w8p
+  cvss: "8.1"
+  joint: true
+- date: "2024-11-15"
+  finding: "FlightPath: stored XSS in the user forms"
+  id: CVE-2024-50983
+  link: https://github.com/redhotchilihacker1/CVE-Hunting/blob/master/CVE-2024-50983/README.md
+  cvss: "5.4"
