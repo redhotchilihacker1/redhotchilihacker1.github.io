@@ -1,6 +1,16 @@
 # Yeni bulgu eklemek icin bir blok kopyala, en uste yapistir.
 # link: CVE'nin ya da advisory'nin yayinlandigi sayfa. joint: baska arastirmacilarla ortaksa true.
 - date: "2026-12-28"
+  finding: "Lakasir: stored XSS via SVG in image upload fields"
+  id: GHSA-38m4-4j99-hchj
+  link: https://github.com/lakasir/lakasir/security/advisories/GHSA-38m4-4j99-hchj
+  cvss: "8.7"
+- date: "2026-12-28"
+  finding: "Lakasir: stored XSS via SVG in purchasing image"
+  id: GHSA-w63r-ghh8-3mmm
+  link: https://github.com/lakasir/lakasir/security/advisories/GHSA-w63r-ghh8-3mmm
+  cvss: "8.7"
+- date: "2026-12-28"
   finding: "Operately: stored XSS via file upload"
   id: GHSA-2pgc-m54f-8hqw
   link: https://github.com/operately/operately/security/advisories/GHSA-2pgc-m54f-8hqw
