@@ -1,6 +1,11 @@
 # Yeni bulgu eklemek icin bir blok kopyala, en uste yapistir.
 # link: CVE'nin ya da advisory'nin yayinlandigi sayfa. joint: baska arastirmacilarla ortaksa true.
 - date: "2026-12-28"
+  finding: "Operately: stored XSS via file upload"
+  id: GHSA-2pgc-m54f-8hqw
+  link: https://github.com/operately/operately/security/advisories/GHSA-2pgc-m54f-8hqw
+  cvss: "8.7"
+- date: "2026-12-28"
   finding: "Bichon: authenticated SSRF via email autoconfig lookup"
   id: GHSA-fjj3-222r-c28p
   link: https://github.com/rustmailer/bichon/security/advisories/GHSA-fjj3-222r-c28p
